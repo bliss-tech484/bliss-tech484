@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My IT Company</title>
+</head>
+<body>
+
+<h1>Welcome to My IT Company</h1>
+<p>We build websites and software solutions.</p>
+
+<h2>Our Services</h2>
+<ul>
+    <li>Web Development</li>
+    <li>Mobile Apps</li>
+    <li>IT Consulting</li>
+</ul>
+
+<p>Contact: info@myitcompany.com</p>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My IT Company</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f4f4f4;
+            text-align: center;
+            padding: 50px;
+        }
+        h1 {
+            color: #007bff;
+        }
+    </style>
+</head>
+<body>
+
+<h1>My IT Company</h1>
+<p>Professional Web & Software Solutions</p>
+
+</body>
+</html>
+
